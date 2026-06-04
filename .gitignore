@@ -1,0 +1,24 @@
+# Ignore datasets and models
+data/*
+dataset/*
+best_KNN_catb/*
+saved_models_extracted_features/*
+saved_models_without_extracting_features/*
+
+# Keep folder structure
+!data/.gitkeep
+!dataset/.gitkeep
+!best_KNN_catb/.gitkeep
+!saved_models_extracted_features/.gitkeep
+!saved_models_without_extracting_features/.gitkeep
+
+# Ignore CatBoost outputs
+catboost_info/
+catboost_info_extracted_features/
+
+# Ignore archive
+archive.zip
+
+# Python
+__pycache__/
+*.pyc
