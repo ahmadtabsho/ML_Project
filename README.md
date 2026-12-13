@@ -56,14 +56,13 @@ Each model is trained in two pipelines:
 ### Prerequisites
 ```bash
 Python 3.7+
-pip install -r requirements.txt
 ```
 
 ### Installation
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/ML_Project.git
+git clone https://github.com/ahmadtabsho/ML_Project.git
 cd ML_Project
 ```
 
